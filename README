@@ -1,0 +1,54 @@
+Crypto Toolkit – README
+
+This project is a simple cryptography toolkit written in Python that demonstrates three core security concepts: hashing, encryption, and digital signatures. The application is menu-driven and runs in the terminal, allowing the user to choose between different cryptographic operations.
+
+1. SHA-256 Hash Generator
+
+The first part of the app computes SHA-256 hashes for either:
+
+A text string entered by the user, or
+
+A file located on the system
+
+Hashing is a one-way function commonly used to store passwords, verify file integrity, and ensure that data hasn’t changed. This implementation uses Python’s built-in hashlib library to produce secure SHA-256 digests.
+
+2. Caesar Cipher (Simple Substitution Cipher)
+
+The second tool demonstrates a basic substitution cipher, specifically the Caesar cipher.
+It supports:
+
+Encrypting plaintext with a user-defined shift value
+
+Decrypting ciphertext by reversing the shift
+
+Although the Caesar cipher is not secure by modern standards, it illustrates the concept of shifting characters and how early encryption worked. It also helps introduce the idea of symmetric encryption, where one key (or shift value) is shared by both parties.
+
+3. Digital Signatures Using OpenSSL
+
+The third feature simulates a real-world digital signature workflow by calling OpenSSL through Python. The user can:
+
+Generate an RSA private/public key pair
+
+Sign a message file using SHA-256 and a private key
+
+Verify a signature with the corresponding public key
+
+This demonstrates the principles of asymmetric cryptography, where a private key is used to sign data and a public key is used to verify authenticity and integrity.
+
+How to Run
+python3 crypto_toolkit.py
+
+
+OpenSSL must be installed for the digital signature portion to work.
+
+Summary
+
+This toolkit showcases:
+
+Integrity (SHA-256 hashing)
+
+Confidentiality (Caesar cipher encryption)
+
+Authentication & Non-repudiation (digital signatures)
+
+It is designed as a simple demonstration of foundational cryptographic concepts using Python and OpenSSL.
